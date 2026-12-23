@@ -27,7 +27,7 @@
   "dependencies": {
     "@electric-sql/pglite": "0.5.4",
     "@pgsql/parser": "1.5.0",
-    "mysql2": "3.24.4",
+    "mysql2": "3.25.0",
     "node-sql-parser": "5.4.0",
     "pg": "8.22.0",
     "sqlite3-parser": "^0.7.1"
@@ -44,7 +44,11 @@
     "@types/pg": "8.20.0",
     "typebox": "1.1.38",
     "typescript": "~5.9.3",
-    "vitest": "~3.2.4"
+    "vitest": "4.1.12"
+  },
+  "overrides": {
+    "source-map-js": "1.2.2",
+    "vite": "7.3.8"
   },
   "engines": {
     "node": ">=22.19.0"
